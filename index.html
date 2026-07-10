@@ -2,60 +2,294 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> student portfolio</title>
-    <link rel="stylesheet" href="stylesheet.css">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <script src="https://unpkg.com/typed.js@2.0.15/dist/typed.umd.js"></script>
 </head>
 <body>
     <header class="header">
-        <a href="#" class="logo">portfolio</a>
+        <a href="#home" class="logo">portfolio</a>
         <nav class="navbar">
-            <a href="#" style="--i:1;"class="active" >Home</a>
-            <a href="#"style="--i:2;" >About</a>
-            <a href="#" style="--i:3;">skill</a>
-            <a href="#" style="--i:4;" >portfolio</a>
-            <a href="#" style="--i:5;">contact</a>
+            <a href="#home" class="active">Home</a>
+            <a href="#about" class="active">about</a>
+            <a href="#skills" class="active">Skills</a>
+            <a href="#projects" class="active">Projects</a>
+            <a href="#contact" class="active">Contact</a>
         </nav>
+        
+
     </header>
-    <section class="home">
+
+    <!-- // hero section -->
+    <section id="home">
         <div class="home-content">
-            <h3>Hello,It's Me</h3>
-            <h1>Khushi Kumari</h1>
-            <h3>And I'm <span class="text"></span></h3>
-            <p>
-             a web designer with experience for over 3 years.
-            <br>
-            expertise is to create website design and frontend design.
-            </p>
-            <div class="home-sci">
-                    <a href="#" style="--i:7;"><i class='bx bxl-facebook'></i></a>
-                    <a href="#" style="--i:8;"><i class='bx bxl-instagram'></i></a>
-                    <a href="#" style="--i:9;"><i class='bx bxl-whatsapp'></i></a>
-                    <a href="#"style="--i:10;"><i class='bx bxl-tiktok'></i></a>
-                    </div>
-                    <a href="#" class="btn-box">More About Me</a>
+            <h1>Hi, I'm Khushi Kumari</h1>
+            <h2> Aspiring Frontend Developer | MERN Stack Learner</h2>
+            <p>I am a B.Tech Computer Science student with a passion for creating responsive and user-friendly websites. Currently, I am learning MERN Stack and continuously improving my web development skills.</p>
+            <button id="hire">Hire Me</button>
+            <a href="Modern Minimalist Professional CV Resume.jpg">Download Resume</a>
+            <div class="social-icons">
+            <a href="https://github.com/khushi1327"><i class='bx bxl-github'></i></a>
+            <a href="https://www.linkedin.com/in/khushi-gupta-453986360/"><i class='bx bxl-linkedin'></i></a>
+            <a href="mailto:khushigupta1372005@gmail.com">
+                <i class="fa-solid fa-envelope"></i></a>
+            <a href="https://instagram.com/khushigupta_13" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
             </div>
         </div>
-    </div>
-    <span class="home-imgHover"></span>
+        <div class="home-image">
+            <img src="images/khushi.jpeg" width="500px" height="500px" alt="khushi">
+        </div>
+
     </section>
-    <section class="about" id="about">
+    <!-- //about section -->
+    <section id="about" id="about">
         <div class="about-img">
-            <img src="khushi.jpeg" alt="khushi kumari">
+            <img src="images/khushi.jpeg" alt="khushi">
         </div>
-        <div class="about-text">
-            <h2>About<span>Me</span></h2>
-            <h4>Full stack Developer!</h4>
+        <div class="about-content">
+            <h2>About <span>Me</span></h2>
+                <p>Hello'i am <strong>Khushi kumari </strong>Computer Science student with a strong passion for web development and technology. I enjoy creating responsive, user-friendly, and visually appealing websites using HTML, CSS, and JavaScript. Currently, I am learning the MERN Stack to enhance my full-stack development skills and continuously improve my programming knowledge. I am always eager to learn new technologies, solve real-world problems, and build innovative web applications.</p>
+                <div class="about-info">
+
+            <div class="info-box">
+                <h3>Education</h3>
+                <p>B.Tech CSE</p>
+                <p>GLA University</p>
+            </div>
+
+            <div class="info-box">
+                <h3>CGPA</h3>
+                <p>69.6%</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Experience</h3>
+                <p>Fresher</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Projects</h3>
+                <p>2+</p>
+            </div>
+
+        </div>
+
+        <a href="Modern Minimalist Professional CV Resume.pdf"
+           class="btn"
+           download>
+            Download CV
+        </a>
+    </div>
+    </section>
+    <!-- //skills section -->
+    <section id="skills" class="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="skills-container">
+
+        <div class="skills-box">
+            <h3>Frontend</h3>
+
+            <div class="skill">
+                <span>HTML</span>
+                <span>95%</span>
+            </div>
+
+            <div class="skill">
+                <span>CSS</span>
+                <span>90%</span>
+            </div>
+
+            <div class="skill">
+                <span>JavaScript</span>
+                <span>80%</span>
+            </div>
+
+            <div class="skill">
+                <span>Bootstrap</span>
+                <span>85%</span>
+            </div>
+        </div>
+
+        <div class="skills-box">
+            <h3>Programming</h3>
+
+            <div class="skill">
+                <span>Java</span>
+                <span>90%</span>
+            </div>
+
+            <div class="skill">
+                <span>DSA</span>
+                <span>70%</span>
+            </div>
+
+            <div class="skill">
+                <span>Python</span>
+                <span>75%</span>
+            </div>
+        </div>
+
+        <div class="skills-box">
+            <h3>Backend</h3>
+
+            <div class="skill">
+                <span>MongoDB</span>
+                <span>65%</span>
+            </div>
+
+            <div class="skill">
+                <span>Node.js</span>
+                <span>60%</span>
+            </div>
+
+            <div class="skill">
+                <span>Express.js</span>
+                <span>55%</span>
+            </div>
+        </div>
+
+        <div class="skills-box">
+            <h3>Tools</h3>
+
+            <div class="skill">
+                <span>Git</span>
+            </div>
+
+            <div class="skill">
+                <span>GitHub</span>
+            </div>
+
+            <div class="skill">
+                <span>VS Code</span>
+            </div>
+
+            <div class="skill">
+                <span>LeetCode</span>
+            </div>
+
+            <div class="skill">
+                <span>GeeksforGeeks</span>
+            </div>
+        </div>
+
+    </div>          
+    </section>
+    <!-- // project section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="projects-container">
+            <!-- project 1 -->
+            <div class="project-card">
+                <img src="portfolio page.jpeg"portfolio project">
+                <h3>Personal Portfolio Website</h3>
+                <p>
+                    A responsive personal portfolio website showcasing my profile,
+                    skills, projects, and contact information with a clean and modern design.
+                </p>
+                <p><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+                <a href="#">GitHub</a>
+                <a href="#">Live Demo</a>
+            </div>
+            <!-- Project 2 -->
+             <div class="project-card">
+
+            <img src="projects/amazone.jpeg" alt="Amazon Clone">
+
+            <h3>Amazon Clone Website</h3>
+
             <p>
-            Hello! My name is Khushi Gupta. I am a BCA student with a strong interest in web development and programming. I enjoy learning new technologies and improving my coding skills by building practical projects.
-            I have knowledge of HTML, CSS, JavaScript, Node.js, Express.js, MongoDB, and Git/GitHub. I am passionate about creating responsive and user-friendly websites and continuously expanding my technical skills.
-            My goal is to start my career as a software developer, contribute to real-world projects, and keep learning modern technologies to grow professionally.
+                Developed a responsive Amazon-inspired e-commerce homepage
+                featuring a navigation bar, search bar, product sections, and footer.
             </p>
-            <a href="#" class=""btn-box>More About Me</a>
+
+            <p><strong>Technologies:</strong> HTML, CSS</p>
+
+            <a href="#">GitHub</a>
+            <a href="#">Live Demo</a>
+
         </div>
     </section>
+    <!-- // contact section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>
+Have a project in mind or want to connect? Feel free to reach out through the contact form or my social profiles. I'll get back to you as soon as possible.
+</p>
+    <div class="contact-container">
+        <div class="contact-info">
+            <!-- contact details -->
+             <h3>Contact Information</h3>
+    <p>
+        <i class="fa-solid fa-envelope"></i>
+        Email: <a href="mailto:khushigupta1372005@gmail.com">khushigupta1372005@gmail.com</a>
+    </p>
+    <p>
+        <i class="fa-brands fa-linkedin"></i>
+        LinkedIn:
+        <a href="https://www.linkedin.com/in/khushi-gupta-453986360/" target="_blank">
+            Khushi Kumari
+        </a>
+    </p>
+    <p>
+        <i class="fa-brands fa-github"></i>
+        GitHub:
+        <a href="https://github.com/khushi1327" target="_blank">
+            khushi1327
+        </a>
+    </p>
+    <p>
+        <i class="fa-solid fa-phone"></i>
+        Phone: +91 9835957663
+    </p>
+
+    </div>
+    <!-- contact form -->
+
+    <div class="contact-form">
+           <h3>Send Me a Message</h3>
+           <form>
+            <input type="text" placeholder="Enter Your Name">
+            <input type="email" placeholder="Enter Your Email">
+            <input type="text" placeholder="Enter Subject">
+            <textarea placeholder="Write Your Message"></textarea>
+
+            <button type="submit">Send Message</button>
+           </form>
+    </div>
+    </section>
+    <footer>
+        <div class="footer-content">
+            <h2>Khushi kumari</h2>
+            <p>
+            Thank you for visiting my portfolio. Let's connect and create something amazing together!
+        </p>
+        <div class="footer-social">
+            <a href="https://github.com/khushi1327">
+                <i class='bx bxl-github'></i>
+            </a>
+            <a href="https://www.linkedin.com/in/khushi-gupta-453986360/">
+                <i class='bx bxl-linkedin'></i>
+            </a>
+            <a href="mailto:khushigupta1372005@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+             <a href="https://instagram.com/khushigupta_13">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+        </div>
+            <p>
+            © 2026 Khushi Kumari. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+    
     <script src="script.js"></script>
 </body>
 </html>
